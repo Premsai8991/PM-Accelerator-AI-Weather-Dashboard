@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PM Accelerator AI Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <div>
+        <h1>AI Weather Dashboard</h1>
+        <p>Full-Stack Weather Forecast Application</p>
+    </div>
+    <div class="developer">
+        <strong>Naga Prem Sai Nellure</strong>
+        <span>PM Accelerator AI Engineer Assessment</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="about-card">
+        <h2>About This Project</h2>
+        <p>
+            This full-stack weather application was built for the PM Accelerator AI Engineer Internship
+            technical assessment. It allows users to search weather forecasts, view a 5-day forecast,
+            store weather records, manage saved data with CRUD operations, and export results.
+        </p>
+        <p>
+            PM Accelerator supports aspiring product managers, AI builders, and technology professionals
+            through hands-on product development, mentorship, and real-world project experience.
+        </p>
+    </section>
+
+    <section class="search-card">
+        <h2>Search Weather Forecast</h2>
+
+        <div class="form-grid">
+            <div>
+                <label>Location</label>
+                <input type="text" id="locationInput" placeholder="Example: Boca Raton, Miami, Dallas Texas">
+            </div>
+
+            <div>
+                <label>Start Date</label>
+                <input type="date" id="startDateInput">
+            </div>
+
+            <div>
+                <label>End Date</label>
+                <input type="date" id="endDateInput">
+            </div>
+
+            <div class="button-group">
+                <button onclick="searchWeather()">Search Weather</button>
+                <button class="secondary-btn" onclick="useCurrentLocation()">Use My Location</button>
+            </div>
+        </div>
+
+        <div id="loadingMessage" class="loading-box"></div>
+        <div id="errorBox" class="error-box"></div>
+    </section>
+
+    <section id="weatherResult" class="weather-result hidden">
+        <h2>Weather Result</h2>
+
+        <div class="weather-summary">
+            <div class="summary-card">
+                <h3 id="resultLocation">Location</h3>
+                <p id="weatherSummary">Weather summary will appear here.</p>
+                <a id="mapsLink" href="#" target="_blank">View on Google Maps</a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span>Average Temp</span>
+                    <strong id="avgTemp">--</strong>
+                </div>
+                <div class="stat-box">
+                    <span>Max Temp</span>
+                    <strong id="maxTemp">--</strong>
+                </div>
+                <div class="stat-box">
+                    <span>Min Temp</span>
+                    <strong id="minTemp">--</strong>
+                </div>
+            </div>
+        </div>
+
+        <h3>Weather Forecast</h3>
+        <div id="forecastCards" class="forecast-grid"></div>
+
+        <h3>Temperature Trend</h3>
+        <div class="chart-container">
+            <canvas id="weatherChart"></canvas>
+        </div>
+    </section>
+
+    <section class="history-card">
+        <div class="section-header">
+            <h2>Saved Weather Records</h2>
+            <div>
+                <button class="secondary-btn" onclick="exportJSON()">Export JSON</button>
+                <button class="secondary-btn" onclick="exportCSV()">Export CSV</button>
+            </div>
+        </div>
+
+        <button onclick="loadHistory()">Refresh History</button>
+        <div id="historyTable" class="history-table"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Developed by Naga Prem Sai Nellure | PM Accelerator AI Weather Dashboard</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
