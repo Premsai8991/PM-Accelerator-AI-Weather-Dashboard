@@ -78,8 +78,8 @@ pm-accelerator-ai-weather-dashboard/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-link>
-cd pm-accelerator-ai-weather-dashboard
+git clone https://github.com/Premsai8991/PM-Accelerator-AI-Weather-Dashboard.git
+cd PM-Accelerator-AI-Weather-Dashboard
 ```
 
 ### 2. Create and activate virtual environment
@@ -168,8 +168,6 @@ Demo video link: https://drive.google.com/file/d/1MVi__RfiiYkiUXKjX_ni1rok840i-C
 ### Export JSON File
 ![Export JSON](screenshots/export-json-file.png)
 
-### Demo GIF
-![Demo GIF](screenshots/demo.gif)
 
 ## Notes
 
